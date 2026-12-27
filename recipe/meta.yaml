@@ -3,7 +3,7 @@
 
 package:
   name: r-raceid
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4a168a907649f9aa656b2c5e01e5ead93db2192b82b9b4f94ea7e4fba4c3bfd1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
